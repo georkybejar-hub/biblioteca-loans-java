@@ -1,0 +1,13 @@
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\App.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\model\Book.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\model\Loan.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\model\Member.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\repo\BookRepository.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\repo\LoanRepository.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\repo\mem\InMemoryBookRepository.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\repo\mem\InMemoryLoanRepository.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\repo\mem\InMemoryMemberRepository.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\repo\MemberRepository.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\service\DomainException.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\service\LoanService.java
+C:\Users\GEORKY\biblioteca-loans-java\biblioteca-loans-java\src\main\java\com\tecsup\library\util\ClockProvider.java
